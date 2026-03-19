@@ -1,0 +1,18 @@
+Code is related to single module of project: Completion Module
+
+Controller:
+    - completions.py: Api related code is writen in this file. 
+    - It contains different API's for GET, POST, PATCH, etc.
+
+Helper:
+    - completions.py: Contains the code that perform the processing, that is required between the models(Database Operation) and Controller(API Operation).
+    - charts.py: Charts helper file contains the code, that will process the data after fetching the data from the database and prepare the database object in the proper formation, that will be used to display the charts.
+
+Models:
+    - completions.py: Database operation related code, here it contains the complex database query that is performed with the help of ORM.
+    - also ORM is performed on the views(Database).
+    - showcase the code, that used to retrive the record from the nested JSON fields and processing.
+
+
+
+
